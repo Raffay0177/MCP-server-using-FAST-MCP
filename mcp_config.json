@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "weather-info": {
+      "command": "python",
+      "args": ["B:\\MCp derver using FAST MCP\\mcp_server.py"],
+      "env": {}
+    }
+  }
+}
+
